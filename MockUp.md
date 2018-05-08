@@ -1,1 +1,1 @@
-.
+![mockup](attachments/mockup.jpg)
